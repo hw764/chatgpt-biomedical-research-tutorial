@@ -73,11 +73,62 @@ The response was reviewed against the original research paper, particularly its 
 
 ### Step 2: Understand the Experimental Methods
 
-**Example prompt:**
+**Prompt Used in ChatGPT:**
 
-"Summarize the experimental methods used in this study. Identify the study design, experimental models, major techniques, and measurements used to evaluate the research question. Explain the purpose of each major method in simple scientific language."
+"Summarize the experimental methods used in this study. Identify the study design, patient groups, sample types, gene-expression analysis techniques, and validation methods. Explain the purpose of each major method in simple scientific language. Use the uploaded paper as your source."
 
-Compare the response with the Methods section of the original paper.
+**ChatGPT-Generated Analysis:**
+
+**1. Overall Study Design**
+
+The researchers conducted a comparative gene-expression study using blood samples from three groups:
+
+- Active tuberculosis (TB): 7 participants.
+- Latent tuberculosis infection (LTBI): 7 participants.
+- Healthy controls: 7 participants.
+
+The study followed two main stages: an initial discovery stage using microarray analysis and an independent validation stage using real-time RT-PCR.
+
+**2. Sample Collection**
+
+The researchers collected blood samples and isolated peripheral blood mononuclear cells (PBMCs), which include immune cells such as T cells, B cells, and monocytes.
+
+RNA was extracted from these cells to measure gene-expression patterns.
+
+**3. Gene-Expression Analysis**
+
+The researchers used two major approaches:
+
+- **Microarray analysis:** Examined thousands of genes to identify differences in gene expression between active TB, LTBI, and healthy individuals.
+- **Bioinformatics analysis:** Used computational tools to identify biological functions, pathways, and protein interactions associated with the differentially expressed genes.
+
+**4. Validation Methods**
+
+The researchers used real-time reverse transcription PCR (RT-PCR) to independently validate selected gene-expression differences in an additional 47 participants.
+
+They also used β-actin normalization and the 2⁻ΔΔCt method to calculate relative gene expression.
+
+**5. Statistical and Computational Analysis**
+
+Several additional methods were used:
+
+- **ANOVA and Tukey's test:** Evaluated statistical differences in gene expression between groups.
+- **ROC analysis:** Evaluated the potential diagnostic performance of candidate biomarkers.
+- **Machine learning:** Decision trees, Random Forest, SVM, and Naïve Bayes were evaluated to determine whether combinations of biomarkers could classify participants into different TB groups.
+
+**6. Overall Experimental Workflow**
+
+Blood collection → PBMC isolation → RNA extraction → Microarray analysis → Bioinformatics → Independent RT-PCR validation → ROC analysis → Machine-learning classification.
+
+**Key Takeaway:**
+
+The study used microarray analysis to identify potential biomarkers, bioinformatics to investigate their biological significance, and RT-PCR to independently validate selected findings. Statistical and machine-learning methods were then used to evaluate their potential diagnostic usefulness.
+
+**Citation:** (Lee et al., 2016)
+
+**Verification:**
+
+The generated explanation was compared with the original paper's Methods and Results sections. Particular attention was given to the participant groups, experimental techniques, and distinction between the initial discovery group and the independent validation group.
 
 ### Step 3: Identify the Major Findings
 
