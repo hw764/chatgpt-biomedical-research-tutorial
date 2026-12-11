@@ -8,6 +8,8 @@ This tutorial demonstrates how students can use ChatGPT as a supplemental tool f
 
 **Important:** ChatGPT should support scientific learning, not replace reading the original research paper or independently verifying scientific information.
 
+**AI Tool Used:** OpenAI ChatGPT (GPT-6.2).
+
 ## 1. Getting Started
 
 ### Requirements
@@ -69,7 +71,7 @@ The implied hypothesis was that active TB and latent TB produce distinct gene-ex
 
 **Verification:**
 
-The response was reviewed against the original research paper, particularly its abstract and introduction, to ensure that the research objective and scientific question were accurately represented.
+The response should be reviewed against the original research paper, particularly its abstract and introduction, to ensure that the research objective and scientific question are accurately represented.
 
 **Screenshots of ChatGPT Interaction:**
 <img width="788" height="210" alt="step1-objective-prompt" src="https://github.com/user-attachments/assets/459ae722-50fe-450e-957e-8b9753f9fdc8" />
@@ -132,7 +134,7 @@ The study used microarray analysis to identify potential biomarkers, bioinformat
 
 **Verification:**
 
-The generated explanation was compared with the original paper's Methods and Results sections. Particular attention was given to the participant groups, experimental techniques, and distinction between the initial discovery group and the independent validation group.
+The generated explanation should be compared with the original paper's Methods and Results sections. Particular attention should be given to the participant groups, experimental techniques, and distinction between the initial discovery group and the independent validation group.
 
 **Screenshots of ChatGPT Interaction:**
 <img width="764" height="324" alt="step2-methods-prompt" src="https://github.com/user-attachments/assets/621c5a91-b647-42e0-bc24-357e90a3264a" />
@@ -376,6 +378,10 @@ ChatGPT can improve research efficiency and support scientific learning. However
 
 ## References
 
+- Lee, S. W., Wu, L. S., Huang, G. M., Huang, K. Y., Lee, T. Y., & Weng, J. T. (2016). Gene expression profiling identifies candidate biomarkers for active and latent tuberculosis. *BMC Bioinformatics, 17*(Suppl 1), 3. https://doi.org/10.1186/s12859-015-0848-x
+
 - OpenAI. ChatGPT. https://chatgpt.com/
+
 - OpenAI. How ChatGPT and our foundation models are developed. https://openai.com/policies/how-chatgpt-and-our-foundation-models-are-developed/
+
 - PubMed Central. https://pmc.ncbi.nlm.nih.gov/
