@@ -246,41 +246,133 @@ General scientific definitions should be distinguished from study-specific findi
 <img width="762" height="221" alt="step4-concepts-prompt" src="https://github.com/user-attachments/assets/aaa7478f-65d6-473a-9dfd-c19d0a7a9291" />
 <img width="950" height="579" alt="step4-concepts-output" src="https://github.com/user-attachments/assets/cc0cb4eb-37f0-4d28-bb9a-3cc7a158b401" />
 
-### Step 5: Critically Evaluate the Research
 
-**Example prompt:**
+### Step 5: Critically Evaluate Research
 
-"Based on the research paper, identify its major strengths and limitations. Discuss potential experimental limitations, unanswered questions, and additional experiments that could strengthen the findings. Only identify limitations supported by the paper or clearly label your suggestions as additional considerations."
+**Prompt Used in ChatGPT:**
 
-Compare the response with the authors' own discussion of limitations.
+"Critically evaluate the uploaded research paper. Identify its major strengths, limitations, potential sources of bias, and areas requiring further investigation. Consider the sample size, experimental design, biomarker validation, machine-learning performance, reproducibility, and clinical applicability. Distinguish limitations acknowledged by the authors from additional limitations identified through your critical analysis. Explain whether the evidence supports the authors' conclusions without overstating the findings."
+
+**ChatGPT-Generated Analysis:**
+
+**1. Major Strengths**
+
+| Strength | Scientific Importance |
+|---|---|
+| Three-group experimental design | Allowed comparisons between active TB, latent TB, and healthy individuals. |
+| Independent RT-PCR validation | Supported the reproducibility of selected gene-expression differences. |
+| RNA quality control | Improved the reliability of molecular measurements. |
+| Multiple analytical methods | Combined molecular biology, bioinformatics, statistics, and machine learning. |
+| Publicly available microarray data | Supported transparency and independent reanalysis through GEO accession GSE62525. |
+
+**2. Limitations Acknowledged by the Authors**
+
+- Small sample size, limiting statistical reliability and generalizability.
+- Lack of functional experiments to establish the biological roles of candidate genes.
+- Use of peripheral blood cells rather than lung tissue.
+- Restricted study population and BCG vaccination history.
+- Lack of longitudinal measurements.
+- Potential influence of other diseases and environmental factors.
+
+**3. Additional Limitations Identified by ChatGPT**
+
+| Potential Limitation | Scientific Concern |
+|---|---|
+| Selection bias | Exclusion of patients with comorbidities may reduce clinical generalizability. |
+| Age-related confounding | Differences in participant age may influence gene-expression patterns. |
+| Immune-cell composition | Differences in cell populations may contribute to observed gene-expression changes. |
+| Overfitting | The small dataset may produce overly optimistic classification performance. |
+| Potential data leakage | Biomarker selection before cross-validation may introduce bias if testing data influenced feature selection. |
+| Lack of external model validation | Internal cross-validation does not establish performance in independent clinical populations. |
+| Limited disease-specificity testing | The biomarkers may not distinguish TB from other respiratory or inflammatory diseases. |
+
+These concerns represent additional critical interpretations and should not be treated as confirmed methodological errors without further investigation.
+
+**4. Reproducibility and Reporting Concerns**
+
+ChatGPT identified several potential inconsistencies requiring further verification:
+
+- Differences in reported participant numbers across sections of the paper.
+- Differences between the reported direction of ASUN expression in Figure 4 and the Discussion.
+- Uncertainty surrounding the interpretation of AUC values below 0.5.
+
+These observations demonstrate why AI-generated analyses must be checked directly against the original publication and underlying data.
+
+**5. Recommendations for Future Research**
+
+- Conduct larger, multicenter studies.
+- Recruit more diverse patient populations.
+- Perform external validation of the finalized classification model.
+- Include patients with other respiratory diseases and comorbidities.
+- Conduct functional experiments to investigate candidate gene mechanisms.
+- Use nested cross-validation to reduce potential feature-selection and model-selection bias.
+- Compare the proposed biomarkers with existing clinical diagnostic methods.
+
+**6. Overall Critical Evaluation**
+
+The study provides preliminary evidence that PTPRC, ASUN, and DHX29 may serve as candidate biomarkers for distinguishing active TB, latent TB, and healthy individuals.
+
+Although the Naïve Bayes model achieved a reported classification accuracy of 97.87%, this result reflects internal cross-validation rather than established clinical performance.
+
+The evidence supports the authors' proof-of-concept conclusions, but further experimental, computational, and clinical validation is required.
+
+**Key Takeaway:**
+
+ChatGPT can assist researchers in identifying methodological strengths, potential limitations, sources of bias, and opportunities for future research. However, AI-generated critical evaluations should support rather than replace independent scientific judgment.
+
+**Citation:** (Lee et al., 2016)
+
+**Verification:**
+
+The generated evaluation should be compared with the original paper's Methods, Results, and Discussion sections. Particular attention should be given to distinguishing author-acknowledged limitations from AI-generated interpretations. Potential reporting inconsistencies and methodological concerns require independent verification before being accepted as factual conclusions.
+
+**Screenshots of ChatGPT Interaction:**
+<img width="730" height="230" alt="step5-evaluation-prompt" src="https://github.com/user-attachments/assets/b4001dea-e268-4647-85c9-a57a50c681f5" />
+<img width="773" height="567" alt="step5-evaluation-output" src="https://github.com/user-attachments/assets/a9f21fc6-e855-41f8-876b-9dc7b5b91bf7" />
+
 
 ## 4. Verifying ChatGPT's Responses
 
-AI-generated responses should never automatically be considered scientifically accurate.
+Although ChatGPT can assist with biomedical research, its responses should not be accepted without independent verification.
 
-Use the following verification process:
+When using ChatGPT to analyze scientific literature:
 
-1. Compare summaries with the original paper.
-2. Confirm experimental methods and findings against the corresponding sections.
-3. Verify scientific terminology using reliable references.
-4. Check that any cited publications actually exist.
-5. Correct or reject statements that are unsupported by the original research.
+- Compare generated summaries with the original publication.
+- Verify numerical results against the original tables and figures.
+- Confirm that citations and references are accurate.
+- Distinguish experimental observations from scientific interpretations.
+- Investigate potential inconsistencies before accepting them as factual.
+- Recognize that AI-generated explanations and illustrations are not original experimental data.
 
-The original research paper should remain the primary source of scientific information.
+In the tuberculosis research example, particular attention should be given to participant sample sizes, gene-expression patterns, biomarker validation, and reported machine-learning performance.
 
 ## 5. Tips and Common Pitfalls
 
-- Use specific prompts rather than broad questions.
-- Ask ChatGPT to distinguish between experimental findings and interpretations.
-- Provide context when asking about specialized biomedical terminology.
-- Break complicated questions into smaller tasks.
-- Verify all scientific claims against the original publication.
-- Do not upload protected health information or confidential research data.
-- Avoid relying on AI-generated citations without independently checking them.
+### Best Practices
+
+- Provide the original research paper as a source.
+- Use specific and detailed prompts.
+- Break complex research questions into smaller tasks.
+- Request explanations appropriate to your scientific background.
+- Ask ChatGPT to distinguish established findings from interpretations.
+- Independently verify important scientific claims.
+
+### Common Pitfalls
+
+- Accepting AI-generated information without verification.
+- Relying on potentially inaccurate or fabricated citations.
+- Confusing statistical significance with clinical significance.
+- Overinterpreting preliminary research findings.
+- Treating internal cross-validation as external clinical validation.
+- Uploading confidential or identifiable patient information.
 
 ## 6. Conclusion
 
-ChatGPT can be a useful supplemental resource for biomedical research by helping students understand scientific literature, interpret experimental methods, and organize complex information. However, it has limitations, including the possibility of generating inaccurate information. Responsible use requires independent verification, critical evaluation, and continued reliance on original scientific literature.
+This tutorial demonstrates how ChatGPT can assist biomedical researchers with scientific literature analysis, experimental method interpretation, identification of major findings, explanation of complex scientific concepts, and critical evaluation of published research.
+
+Using a published tuberculosis biomarker study as an example, the tutorial illustrates how structured prompts can generate useful scientific explanations and identify potential methodological limitations.
+
+ChatGPT can improve research efficiency and support scientific learning. However, it should be used as a supplementary research tool rather than a replacement for primary literature, independent analysis, or professional scientific judgment.
 
 ## References
 
