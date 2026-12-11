@@ -203,13 +203,48 @@ The generated response should be checked against the original paper, particularl
 <img width="774" height="218" alt="step3-findings-prompt" src="https://github.com/user-attachments/assets/68ea1ff3-1401-409a-806c-dec80f747714" />
 <img width="864" height="496" alt="step3-findings-output" src="https://github.com/user-attachments/assets/d251c7a6-8f12-499b-a69d-ba026a2f30c8" />
 
+
 ### Step 4: Understand Complex Biomedical Concepts
 
-**Example prompt:**
+**Prompt Used in ChatGPT:**
 
-"Explain the molecular mechanism discussed in this paper. Break the mechanism down into individual steps and explain how the findings relate to the biological process being studied."
+"Explain the following biomedical and computational concepts used in the uploaded research paper: differential gene expression, gene-expression biomarkers, microarray analysis, real-time RT-PCR, ROC curves and AUC, and 5-fold cross-validation. For each concept, provide a simple scientific definition, explain its purpose, and describe how it was applied in this specific study. Clearly distinguish general scientific explanations from information reported in the paper."
 
-This can be particularly helpful when reviewing complicated signaling pathways, drug mechanisms, or molecular interactions.
+**ChatGPT-Generated Analysis:**
+
+| Concept | Scientific Definition and Purpose | Application in the Study |
+|---|---|---|
+| Differential Gene Expression | Differences in gene-expression levels between biological conditions. Used to identify disease-associated genes. | Compared gene-expression patterns among active TB, latent TB, and healthy individuals. |
+| Gene-Expression Biomarkers | Measurable gene-expression patterns that may indicate a particular disease or biological condition. | Identified PTPRC, ASUN, DHX29, and NEMF as candidate biomarkers. |
+| Microarray Analysis | A high-throughput technique that measures the expression of thousands of genes simultaneously. | Screened thousands of genes to identify potential TB biomarkers. |
+| Real-Time RT-PCR | Converts RNA into complementary DNA and measures gene expression through fluorescence during amplification. | Independently validated the expression differences of four candidate genes. |
+| ROC Curves and AUC | Evaluate how effectively a biomarker distinguishes between biological or disease conditions. | Assessed the diagnostic discrimination of individual candidate biomarkers. |
+| 5-Fold Cross-Validation | Divides a dataset into five subsets, repeatedly using four for training and one for testing. | Evaluated machine-learning models that classified individuals according to TB infection status. |
+
+**How These Concepts Work Together:**
+
+1. Microarray analysis screens thousands of genes.
+2. Differential gene-expression analysis identifies genes expressed differently among patient groups.
+3. Candidate gene-expression biomarkers are selected.
+4. Real-time RT-PCR independently validates selected expression differences.
+5. ROC curves and AUC evaluate individual biomarker performance.
+6. Machine learning and 5-fold cross-validation evaluate combined biomarker classification performance.
+
+**Key Takeaway:**
+
+ChatGPT can assist researchers in understanding complex biomedical and computational techniques by simplifying scientific terminology and connecting general concepts to their practical applications in published research.
+
+However, simplified explanations should not replace the original scientific literature. For example, cross-validation within a small dataset does not replace external validation in a larger, independent population.
+
+**Citation:** (Lee et al., 2016)
+
+**Verification:**
+
+General scientific definitions should be distinguished from study-specific findings. The applications of each technique should be checked against the original paper's Methods and Results sections. Any AI-generated conceptual illustrations should be identified as educational examples rather than original experimental data.
+
+**Screenshots of ChatGPT Interaction:**
+<img width="762" height="221" alt="step4-concepts-prompt" src="https://github.com/user-attachments/assets/aaa7478f-65d6-473a-9dfd-c19d0a7a9291" />
+<img width="950" height="579" alt="step4-concepts-output" src="https://github.com/user-attachments/assets/cc0cb4eb-37f0-4d28-bb9a-3cc7a158b401" />
 
 ### Step 5: Critically Evaluate the Research
 
