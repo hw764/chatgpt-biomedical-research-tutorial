@@ -71,6 +71,10 @@ The implied hypothesis was that active TB and latent TB produce distinct gene-ex
 
 The response was reviewed against the original research paper, particularly its abstract and introduction, to ensure that the research objective and scientific question were accurately represented.
 
+**Screenshots of ChatGPT Interaction:**
+<img width="788" height="210" alt="step1-objective-prompt" src="https://github.com/user-attachments/assets/459ae722-50fe-450e-957e-8b9753f9fdc8" />
+<img width="827" height="556" alt="step1-objective-output" src="https://github.com/user-attachments/assets/7cfba542-0564-47db-a096-36744e807bc9" />
+
 ### Step 2: Understand the Experimental Methods
 
 **Prompt Used in ChatGPT:**
@@ -130,13 +134,74 @@ The study used microarray analysis to identify potential biomarkers, bioinformat
 
 The generated explanation was compared with the original paper's Methods and Results sections. Particular attention was given to the participant groups, experimental techniques, and distinction between the initial discovery group and the independent validation group.
 
-### Step 3: Identify the Major Findings
+**Screenshots of ChatGPT Interaction:**
+<img width="764" height="324" alt="step2-methods-prompt" src="https://github.com/user-attachments/assets/621c5a91-b647-42e0-bc24-357e90a3264a" />
+<img width="914" height="632" alt="step2-methods-output" src="https://github.com/user-attachments/assets/36d836d5-b688-4eec-96d0-79eaa354342c" />
 
-**Example prompt:**
 
-"Identify the three to five most important findings from this research paper. Explain what the results demonstrate and distinguish between the experimental observations and the authors' interpretations."
+### Step 3: Identify Major Findings
 
-Review the Results and Discussion sections to verify the findings.
+**Prompt Used in ChatGPT:**
+
+"Identify the three to five most important findings from this research paper. Explain what the results demonstrate in simple scientific language. Distinguish between the experimental observations and the authors' interpretations. Use the uploaded paper as your source and avoid introducing unsupported conclusions."
+
+**ChatGPT-Generated Analysis:**
+
+**1. Distinct Gene-Expression Profiles**
+
+- **Experimental observation:** Microarray analysis identified different gene-expression patterns among active TB patients, latent TB patients, and healthy controls.
+- **Authors' interpretation:** Different TB infection states may produce distinct molecular signatures that could be useful for diagnosis.
+
+**2. Differences in Biological Pathways**
+
+- **Experimental observation:** Bioinformatics analysis identified differences in pathways associated with immune responses, metabolism, apoptosis, and cellular signaling.
+- **Authors' interpretation:** These biological processes may contribute to differences between active and latent TB. However, the study did not establish causation.
+
+**3. Validation of Candidate Biomarkers**
+
+Four genes were independently evaluated using real-time RT-PCR:
+
+| Gene | Observed Expression Pattern |
+|---|---|
+| PTPRC (CD45) | Lower expression in active TB |
+| ASUN | Lower expression in latent TB |
+| NEMF | Higher expression in latent TB |
+| DHX29 | Higher expression in latent TB |
+
+These results supported the reproducibility of selected gene-expression differences identified through microarray analysis.
+
+**4. Diagnostic Potential of Candidate Biomarkers**
+
+ROC analysis identified PTPRC, ASUN, and DHX29 as promising candidate biomarkers. NEMF demonstrated poor discriminatory ability and was excluded from the machine-learning classification models.
+
+This demonstrates that statistically significant gene-expression differences do not necessarily translate into effective diagnostic biomarkers.
+
+**5. Machine-Learning Classification Performance**
+
+The researchers evaluated four machine-learning algorithms using 5-fold cross-validation.
+
+| Machine-Learning Model | Best Reported Accuracy |
+|---|---:|
+| Decision Tree | 91.49% |
+| Random Forest | 93.62% |
+| Support Vector Machine | 95.74% |
+| Naïve Bayes | 97.87% |
+
+The Naïve Bayes model combining PTPRC, ASUN, and DHX29 achieved the highest reported classification accuracy.
+
+**Key Takeaway:**
+
+The study identified promising gene-expression biomarkers that may help distinguish active TB, latent TB, and healthy individuals. However, the findings represent a proof of concept rather than a clinically established diagnostic test. Further validation in larger, independent populations is necessary.
+
+**Citation:** (Lee et al., 2016)
+
+**Verification:**
+
+The generated response should be checked against the original paper, particularly Tables 1–3, Figures 3–4, and the Results and Discussion sections. Gene-expression patterns, classification accuracy, and study limitations should be verified before accepting the AI-generated conclusions.
+
+**Screenshots of ChatGPT Interaction:**
+<img width="774" height="218" alt="step3-findings-prompt" src="https://github.com/user-attachments/assets/68ea1ff3-1401-409a-806c-dec80f747714" />
+<img width="864" height="496" alt="step3-findings-output" src="https://github.com/user-attachments/assets/d251c7a6-8f12-499b-a69d-ba026a2f30c8" />
 
 ### Step 4: Understand Complex Biomedical Concepts
 
