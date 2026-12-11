@@ -39,8 +39,6 @@ Once the paper has uploaded, use the following prompts to examine its contents.
 
 ### Step 1: Identify the Research Objective
 
-### Step 1: Identify the Research Objective
-
 #### Example: Applying ChatGPT to a Published TB Research Paper
 
 **Research Paper:**
