@@ -39,7 +39,27 @@ Once the paper has uploaded, use the following prompts to examine its contents.
 
 ### Step 1: Identify the Research Objective
 
-**Example prompt:**
+#### Example: Applying ChatGPT to a Published TB Research Paper
+
+**Research Paper:**
+
+Lee, S. W., Wu, L. S., Huang, G. M., Huang, K. Y., Lee, T. Y., & Weng, J. T. (2016). Gene expression profiling identifies candidate biomarkers for active and latent tuberculosis. *BMC Bioinformatics, 17*(Suppl 1), 3. https://doi.org/10.1186/s12859-015-0848-x
+
+**Research Objective:**
+
+The researchers aimed to identify differences in gene expression between individuals with active tuberculosis (TB) and latent tuberculosis infection (LTBI). Their goal was to identify potential gene-expression biomarkers that could help distinguish between these groups and improve TB diagnosis.
+
+**Research Question:**
+
+Can differences in gene-expression patterns be used to distinguish individuals with active TB from those with latent TB infection?
+
+**Hypothesis:**
+
+The implied hypothesis was that active TB and latent TB produce distinct gene-expression patterns that can be identified through gene-expression profiling. These differences may help identify biomarkers useful for distinguishing between the two conditions.
+
+*Note: This hypothesis is an interpretation of the study's research objective rather than a formally stated hypothesis from the authors.*
+
+**Citation:** (Lee et al., 2016)
 
 "Read the uploaded research paper and explain its main research objective and hypothesis. Identify the scientific question the researchers were attempting to answer. Use information from the paper and avoid introducing unsupported claims."
 
