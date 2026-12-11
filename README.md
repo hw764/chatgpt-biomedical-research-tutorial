@@ -39,11 +39,19 @@ Once the paper has uploaded, use the following prompts to examine its contents.
 
 ### Step 1: Identify the Research Objective
 
+### Step 1: Identify the Research Objective
+
 #### Example: Applying ChatGPT to a Published TB Research Paper
 
 **Research Paper:**
 
 Lee, S. W., Wu, L. S., Huang, G. M., Huang, K. Y., Lee, T. Y., & Weng, J. T. (2016). Gene expression profiling identifies candidate biomarkers for active and latent tuberculosis. *BMC Bioinformatics, 17*(Suppl 1), 3. https://doi.org/10.1186/s12859-015-0848-x
+
+**Prompt Used in ChatGPT:**
+
+"Read the uploaded research paper and explain its main research objective and hypothesis. Identify the scientific question the researchers were attempting to answer. Use information from the paper and avoid introducing unsupported claims."
+
+**ChatGPT-Generated Analysis:**
 
 **Research Objective:**
 
@@ -61,9 +69,9 @@ The implied hypothesis was that active TB and latent TB produce distinct gene-ex
 
 **Citation:** (Lee et al., 2016)
 
-"Read the uploaded research paper and explain its main research objective and hypothesis. Identify the scientific question the researchers were attempting to answer. Use information from the paper and avoid introducing unsupported claims."
+**Verification:**
 
-Review the response and compare it with the paper's abstract and introduction.
+The response was reviewed against the original research paper, particularly its abstract and introduction, to ensure that the research objective and scientific question were accurately represented.
 
 ### Step 2: Understand the Experimental Methods
 
